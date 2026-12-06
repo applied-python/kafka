@@ -102,14 +102,14 @@ If Kafka is already installed and working on your machine, skip to
 
 </div>
 
-## What You Will Set Up
+## Set Up
 
 By the end of setting up a Kafka project you will have:
 
 - Kafka installed and configured on your machine
 - The Kafka broker running as a local service
 - A topic created for your project (used to broker messages)
-- Four terminals open and ready:
+- **Four terminals** open and ready:
     1. Kafka broker running (tab name: **kafka**)
     2. Kafka topic management (tab name: **topics**)
     3. Producer ready to send messages (tab name: **producer**)
@@ -117,20 +117,20 @@ By the end of setting up a Kafka project you will have:
 
 ## Tasks
 
-**Once per computer:**
+### Once per computer
 
 - [Windows and WSL](windows-wsl.md) (Windows only): install WSL.
 - [Install Kafka](install-kafka.md): download and configure Kafka.
   Once successful, we don't need to do this again.
 
-**Each work session:**
+### Each work session
 
 - [Start Kafka](start-kafka.md): start the broker in its own terminal.
-- [Manage Terminals](many-terminals.md): open the terminals
+- [Manage Terminals](many-terminals.md): open terminals
   for the broker, topics, producer, and consumer.
 - [Stop Kafka](stop-kafka.md): shut down the broker cleanly when you finish.
 
-**Once per project, or as needed:**
+### Once per project, or as needed
 
 - [Create a Topic](create-topic.md): create the project's topic.
 - [Manage Topics](manage-topics.md): list, describe, and delete topics.
