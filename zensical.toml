@@ -1,0 +1,122 @@
+# ============================================================
+# zensical.toml (APPLIED PYTHON KAFKA GUIDE)
+# ============================================================
+# Updated: 2026-12-06
+#
+# WHAT: Zensical builds the Markdown files in docs/ into a website in site/.
+#
+# WHY: One shared, task-based Kafka guide that every streaming
+#      project links to, instead of a copy in each project.
+#
+# REQ: pyproject.toml docs dependency group includes zensical
+#      and mkdocstrings[python].
+#
+# OBS: Same look and extras as the Applied Python setup guide.
+# OBS: The nav list below sets the order of the task pages.
+# OBS: includes/ holds shared snippets, such as opening a terminal.
+#
+# HOW: Build to check for errors, or preview in a browser
+#      (refreshes as files change; Ctrl+C stops):
+#
+#   uv run --group docs zensical build
+#   uv run --group docs zensical serve --open
+# ============================================================
+
+[project]
+site_name = "Applied Python | Kafka"
+site_url = "https://applied-python.github.io/kafka/"
+repo_url = "https://github.com/applied-python/kafka"
+repo_name = "applied-python/kafka"
+site_description = "Install, start, and manage a local Kafka broker for streaming projects."
+docs_dir = "docs"
+site_dir = "site" # WHY: Generated output; ignored by Git.
+edit_uri = "edit/main/docs/" # WHY: "Edit this page" links to GitHub.
+
+extra_css = [
+    "stylesheets/extra.css",
+    "stylesheets/applied-python.css", # WHY: Shared Applied Python look and OS picker.
+]
+extra_javascript = [
+    "javascripts/applied-python.js", # WHY: OS picker, progress, and animation controls.
+    "javascripts/read-aloud.js",     # WHY: Optional Read Aloud.
+    "javascripts/concept-quiz.js",   # WHY: Optional Concept Quiz.
+    "javascripts/view-analytics.js", # WHY: Optional View Analytics.
+    "javascripts/ai-assistant.js",   # WHY: Optional AI Assistant.
+    "javascripts/show-me.js",        # WHY: Hide help switch for Show me blocks.
+]
+
+nav = [
+    { "Home" = "index.md" },
+    { "Windows: WSL" = "windows-wsl.md" },
+    { "Install Kafka" = "install-kafka.md" },
+    { "Manage Terminals" = "many-terminals.md" },
+    { "Start Kafka" = "start-kafka.md" },
+    { "Create a Topic" = "create-topic.md" },
+    { "Manage Topics" = "manage-topics.md" },
+    { "Stop Kafka" = "stop-kafka.md" },
+]
+
+[project.extra.analytics]
+provider = "google"
+property = "G-YV5GSEDP3R" # WHY: Applied Python GA4 Measurement ID (shared with setup).
+
+[project.extra]
+social = [
+    { icon = "fontawesome/brands/github", link = "https://github.com/applied-python/kafka" },
+]
+
+# WHY: Same Markdown extensions as setup; snippets needs this table,
+#      and listing any extension replaces Zensical's default set.
+[project.markdown_extensions]
+admonition = {}
+md_in_html = {}
+attr_list = {}
+pymdownx.details = {}
+pymdownx.tasklist = { custom_checkbox = true }
+pymdownx.superfences = { custom_fences = [{ name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" }] }
+pymdownx.snippets = { base_path = ["includes"], check_paths = true } # WHY: Fail the build if an include is missing.
+
+[project.plugins.mkdocstrings.handlers.python]
+paths = ["src"]
+
+[project.plugins.mkdocstrings.handlers.python.options]
+docstring_style = "google"
+show_submodules = true
+
+[project.plugins.search]
+lang = "en"
+
+[project.theme]
+features = [
+    "content.code.copy",
+    "navigation.footer",
+    "navigation.expand",
+    "navigation.indexes",
+    "navigation.path",
+    "navigation.prune",
+    "navigation.top",
+    "navigation.tracking",
+    "toc.follow",
+    "toc.integrate",
+]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to system preference"

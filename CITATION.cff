@@ -1,0 +1,62 @@
+# ============================================================
+# CITATION.cff (How to cite this project)
+# ============================================================
+# REQ: Professional open projects SHOULD include this file.
+# USAGE: See https://citation-file-format.github.io/ for details.
+# check with:
+# uvx cffconvert --validate
+
+cff-version: "1.2.0"
+message: "If you use this work, please cite it using the metadata in CITATION.cff."
+type: software
+
+title: "Applied Python Kafka"
+version: "0.1.0"
+date-released: "2026-12-06"
+
+authors:
+  - family-names: Case
+    given-names: Denise M.
+    orcid: "https://orcid.org/0000-0001-6165-7389"
+    affiliation: "Northwest Missouri State University, USA"
+
+repository-code: "https://github.com/applied-python/kafka/"
+url: "https://applied-python.github.io/kafka/"
+license: MIT
+
+abstract: |
+  Applied Python Kafka provides reusable, cross-platform guidance
+  for working with Apache Kafka in professional Python projects.
+  The guide covers local installation and configuration,
+  Windows Subsystem for Linux (WSL2), broker startup and shutdown,
+  topic management, and multiple-terminal workflows
+  for producers and consumers. It supports practitioners
+  with varying levels of computing experience.
+
+keywords:
+  - python
+  - applied-python
+  - professional-python
+  - apache-kafka
+  - streaming-data
+  - message-broker
+  - event-streaming
+  - wsl2
+  - kraft
+  - development-environment
+  - developer-tools
+  - cross-platform
+  - education
+  - teaching
+  - learning
+  - practitioners
+  - computer-science-education
+  - data-analytics-education
+  - professional-practice
+  - reproducible-workflows
+  - git
+  - github
+  - vscode
+  - uv
+  - zensical
+  - open-source

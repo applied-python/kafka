@@ -1,0 +1,102 @@
+# Applied Python: Kafka
+
+<!-- README opening order
+
+1. Title
+2. Project specific links, eg. Docs Site
+3. Standard tooling badges: Python / uv / CI / License / Links / Dependabot
+4. One-line positioning statement
+5. Hosted documentation link
+6. Requirements
+7. Developer / Updating the Documentation
+8. Resources
+9. Citation
+10. License
+-->
+
+[![Docs Site](https://img.shields.io/badge/docs-site-blue?logo=github)](https://applied-python.github.io/kafka/)
+[![Python 3.15](https://img.shields.io/badge/python-3.15%2B-blue?logo=python)](https://github.com/applied-python/kafka/blob/main/pyproject.toml)
+[![uv managed](https://img.shields.io/badge/uv-managed-DE5FE9)](https://docs.astral.sh/uv/)
+[![Zensical docs](https://img.shields.io/badge/Zensical-docs-purple)](https://zensical.org/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
+
+[![CI Status](https://github.com/applied-python/kafka/actions/workflows/ci-python-zensical.yml/badge.svg?branch=main)](https://github.com/applied-python/kafka/actions/workflows/ci-python-zensical.yml)
+[![Deploy Docs](https://github.com/applied-python/kafka/actions/workflows/deploy-zensical-ga-ai.yml/badge.svg?branch=main)](https://github.com/applied-python/kafka/actions/workflows/deploy-zensical-ga-ai.yml)
+[![Check Links](https://github.com/applied-python/kafka/actions/workflows/links.yml/badge.svg?branch=main)](https://github.com/applied-python/kafka/actions/workflows/links.yml)
+[![Dependabot](https://img.shields.io/badge/Dependabot-enabled-brightgreen.svg)](https://github.com/applied-python/kafka/security)
+
+> Build with confidence.
+
+<!--
+REQ: Title, badges, and positioning statement appear before anything else.
+WHY: README opens with exactly one page title, credibility signals,
+then a concise scope statement.
+-->
+
+## Kafka Guide
+
+[**Get Ready**](https://applied-python.github.io/kafka/)
+
+Install, start, and manage a local Apache Kafka broker
+on Windows (using WSL2), macOS, or Linux.
+
+## Overview and Scope
+
+This repository provides reusable, cross-platform guidance
+for working with Apache Kafka in professional Python projects.
+
+- Install and configure Kafka locally.
+- Start and stop Kafka and manage topics.
+- Work with multiple terminals, producers, and consumers.
+
+Complete installation once per computer.
+Reuse the operating workflows for each Kafka project.
+
+The guide supports students, instructors, and practitioners.
+
+Complete [Applied Python Setup](https://applied-python.github.io/setup/)
+before working with Python projects.
+
+Use [EPIC Workflows](https://applied-python.github.io/epic/)
+for professional Python project work.
+
+## Requirements
+
+No setup is required to view or use the
+[guide](https://applied-python.github.io/kafka/).
+
+## Key Files
+
+- `docs/` (folder with Markdown files)
+- `zensical.toml` (website configuration and navigation)
+
+If curious about the supporting files, see
+[this explainer site](https://pup-pack.github.io/professional-python-project-explainer/).
+
+## Annotations
+
+[.annotations/annotations.md](./.annotations/annotations.md)
+
+<!--
+WHY: Keep decision rationale close to code and configuration.
+-->
+
+## Citation
+
+[CITATION.cff](./CITATION.cff)
+
+<!--
+WHY: Support correct citation and attribution.
+-->
+
+## Documentation
+
+[Documentation (The Guide)](https://applied-python.github.io/kafka/)
+
+## License
+
+[MIT](./LICENSE)
+
+<!--
+WHY: Provide terms of reuse and limits of liability.
+-->

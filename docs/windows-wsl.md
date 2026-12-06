@@ -1,0 +1,92 @@
+---
+title: "Windows: WSL"
+---
+
+<!-- On a page that could be read aloud,
+use two asterisks instead of backticks
+for code. -->
+
+<p class="ap-step">Windows only · once per computer</p>
+
+# Windows and WSL
+
+> Windows users need WSL before installing Kafka.
+> Complete this page before following the Kafka setup steps.
+
+<div class="ap-os" data-os="mac linux" markdown>
+
+!!! note "Not needed on macOS or Linux"
+
+    Kafka runs directly on macOS and Linux.
+    Continue with [Install Kafka](install-kafka.md).
+
+</div>
+
+## What is WSL?
+
+**WSL** (Windows Subsystem for Linux) lets you run a Linux terminal
+directly on Windows.
+Kafka runs natively on Linux and macOS.
+On Windows, it runs inside WSL.
+
+## 1. Check Whether WSL Is Installed
+
+Open PowerShell and run:
+
+```powershell
+wsl --status
+```
+
+If you see a version and distribution name, WSL is already installed.
+Skip to [3. Verify WSL Works](#3-verify-wsl-works).
+
+If you see an error, continue with the installation steps.
+
+## 2. Install WSL
+
+In PowerShell (run as Administrator):
+
+```powershell
+wsl --install
+```
+
+Restart your machine when prompted.
+
+## 3. Verify WSL Works
+
+Open PowerShell and start a WSL session:
+
+```powershell
+wsl
+```
+
+Your prompt should change to show a Linux shell
+(something like **username@machine:~$**).
+Type **exit** to return to PowerShell.
+
+- [ ] **wsl** opens a Linux prompt.
+
+## Two Terminal Types in VS Code
+
+Once your project is open in VS Code, you will use two types of terminals:
+
+| Terminal       | Used for                                                   |
+| -------------- | ---------------------------------------------------------- |
+| **PowerShell** | Running Python (**uv run ...**), Git, all project commands |
+| **WSL (bash)** | Starting and stopping Kafka, managing topics               |
+
+## Open a WSL Terminal in VS Code
+
+To open a WSL terminal in VS Code, either:
+
+- Click the **+** arrow in the terminal panel
+  and select **WSL** from the dropdown, or
+- Open a PowerShell terminal and run:
+
+```powershell
+wsl
+```
+
+## Next
+
+Continue with [Install Kafka](install-kafka.md).
