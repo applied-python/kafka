@@ -34,7 +34,7 @@ build-backend = "hatchling.build"
 # === 1. PROJECT IDENTITY ===
 name = "kafka"                                                         # CUSTOM: Package distribution name (use lowercase and dashes).
 dynamic = ["version"]                                                  # WHY: Version is computed from git tags at build time.
-description = "Install, start, and manage a local Kafka broker for streaming projects."
+description = "Install, start, and manage Apache Kafka locally for Python streaming data projects."
 readme = "README.md"
 
 # === 2. PROJECT ATTRIBUTION ===

@@ -25,7 +25,7 @@
 [![Check Links](https://github.com/applied-python/kafka/actions/workflows/links.yml/badge.svg?branch=main)](https://github.com/applied-python/kafka/actions/workflows/links.yml)
 [![Dependabot](https://img.shields.io/badge/Dependabot-enabled-brightgreen.svg)](https://github.com/applied-python/kafka/security)
 
-> Build with confidence.
+> Install, start, and manage Apache Kafka locally for Python streaming data projects.
 
 <!--
 REQ: Title, badges, and positioning statement appear before anything else.
