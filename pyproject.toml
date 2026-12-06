@@ -32,8 +32,8 @@ build-backend = "hatchling.build"
 [project]
 
 # === 1. PROJECT IDENTITY ===
-name = "kafka"                                                         # CUSTOM: Package distribution name (use lowercase and dashes).
-dynamic = ["version"]                                                  # WHY: Version is computed from git tags at build time.
+name = "kafka"                                                                                      # CUSTOM: Package distribution name (use lowercase and dashes).
+dynamic = ["version"]                                                                               # WHY: Version is computed from git tags at build time.
 description = "Install, start, and manage Apache Kafka locally for Python streaming data projects."
 readme = "README.md"
 
@@ -80,8 +80,8 @@ classifiers = [
 # REQ: Keep runtime dependencies minimal and focused on essential functionality.
 dependencies = [
     "datafun-toolkit",               # WHY: Provides professional Python utilities for privacy-preserving logging.
-    "google-analytics-data>=0.23.0",
-    "tzdata>=2026.5",
+    "google-analytics-data>=0.23.0", # WHY: Provides Google Analytics data access for tracking and analysis.
+    "tzdata>=2026.5",                # WHY: Provides time zone data for accurate date and time handling.
 ]
 
 # === 5. PROJECT URLS ===
