@@ -15,25 +15,25 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ## [0.1.0] - 2026-12-06
 
-### Added
+Initial release.
+Replaces the Kafka pages in pro-analytics-02.
 
 ### Added
 
-- Established Applied Python Setup as an independent resource.
-- Preserved machine setup instructions from the Guide to Professional Python.
-- Applied Python landing page and visual identity
-  (neutral palette, animated network header).
-- Light, dark, and system appearance options (system by default).
-- Seven-step setup guide with one page per step:
-  GitHub account, Repos folder, file extensions and hidden files,
-  Git, VS Code, uv, and verification.
-- Operating system picker (Windows, macOS, Linux) that guesses the reader's
-  system, remembers the choice, and shows only matching instructions.
-- Explicit per-OS instructions for opening a terminal and pasting commands.
-- Verification checklists, progress tracking, copy buttons on code blocks,
-  and Previous/Next step navigation.
-- Git configuration for default branch **main** and VS Code as Git's editor.
-- Troubleshooting for "command not found" on the Verify page.
+- Established Applied Python Kafka as a shared, task-based guide
+  for streaming data projects.
+- Preserved the Kafka instructions from pro-analytics-02.
+- Same look and features as Applied Python Setup
+  (appearance options, operating system picker, copy buttons).
+- Task pages grouped by when they are needed:
+  once per computer (Windows WSL, Install Kafka),
+  each work session (Manage Terminals, Start Kafka, Stop Kafka),
+  and once per project (Create a Topic, Manage Topics).
+- Four-terminal approach: kafka, topics, producer, and consumer.
+- Windows guidance: WSL terminals for Kafka and topics,
+  PowerShell terminals for the project,
+  and the IPv6 setting in **.env**.
+- Verification checklists and "If Something Goes Wrong" sections.
 
 ---
 
