@@ -58,11 +58,9 @@ Your prompt will change to something like **username@DESKTOP:~$**.
 Right-click on your terminal tab name (e.g. **wsl**, **bash**, or **zsh**).
 Select **Rename** (or press **F2**) and change the name to **kafka**.
 
-## 3. Install Java 17+
+## 3. Install Java
 
-Kafka 4.2 supports Java 17, 21, and 25.
-We recommend Java 17 because it is likely the most stable baseline required
-for Kafka 4.x and is widely available across machines.
+Install Java.
 
 <div class="ap-os" data-os="windows linux" markdown>
 
@@ -70,7 +68,7 @@ for Kafka 4.x and is widely available across machines.
 
 ```shell
 sudo apt update && sudo apt upgrade -y
-sudo apt install -y openjdk-17-jdk curl wget
+sudo apt install -y openjdk-25-jdk curl wget
 java --version
 ```
 
@@ -79,7 +77,7 @@ java --version
 <div class="ap-os" data-os="mac" markdown>
 
 ```shell
-brew install openjdk@17
+brew install openjdk@25
 java --version
 ```
 
@@ -90,13 +88,13 @@ java --version
 **Red Hat / Fedora:**
 
 ```shell
-sudo dnf install -y java-17-openjdk java-17-openjdk-devel curl wget
+sudo dnf install -y java-25-openjdk java-25-openjdk-devel curl wget
 java --version
 ```
 
 </div>
 
-Expected output: **openjdk 17.x.x** or higher.
+Expected output: **openjdk 25.x.x**.
 
 ## 4. Set JAVA_HOME
 
@@ -111,13 +109,13 @@ you must use that path instead.
 Most Windows computers (AMD/Intel):
 
 ```shell
-echo 'export JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64' >> ~/.bashrc
+echo 'export JAVA_HOME=/usr/lib/jvm/java-25-openjdk-amd64' >> ~/.bashrc
 ```
 
 Windows on ARM:
 
 ```shell
-echo 'export JAVA_HOME=/usr/lib/jvm/java-17-openjdk-arm64' >> ~/.bashrc
+echo 'export JAVA_HOME=/usr/lib/jvm/java-25-openjdk-arm64' >> ~/.bashrc
 ```
 
 Then:
@@ -134,7 +132,7 @@ source ~/.bashrc
 Apple Silicon:
 
 ```shell
-echo 'export JAVA_HOME=/opt/homebrew/opt/openjdk@17' >> ~/.zshrc
+echo 'export JAVA_HOME=/opt/homebrew/opt/openjdk@25' >> ~/.zshrc
 echo 'export PATH="$JAVA_HOME/bin:$PATH"' >> ~/.zshrc
 source ~/.zshrc
 ```
@@ -142,7 +140,7 @@ source ~/.zshrc
 Intel:
 
 ```shell
-echo 'export JAVA_HOME=/usr/local/opt/openjdk@17' >> ~/.zshrc
+echo 'export JAVA_HOME=/usr/local/opt/openjdk@25' >> ~/.zshrc
 echo 'export PATH="$JAVA_HOME/bin:$PATH"' >> ~/.zshrc
 source ~/.zshrc
 ```
@@ -154,7 +152,7 @@ source ~/.zshrc
 Ubuntu / Debian:
 
 ```shell
-echo 'export JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64' >> ~/.bashrc
+echo 'export JAVA_HOME=/usr/lib/jvm/java-25-openjdk-amd64' >> ~/.bashrc
 echo 'export PATH="$JAVA_HOME/bin:$PATH"' >> ~/.bashrc
 source ~/.bashrc
 ```
@@ -162,7 +160,7 @@ source ~/.bashrc
 Red Hat / Fedora:
 
 ```shell
-echo 'export JAVA_HOME=/usr/lib/jvm/java-17-openjdk' >> ~/.bashrc
+echo 'export JAVA_HOME=/usr/lib/jvm/java-25-openjdk' >> ~/.bashrc
 echo 'export PATH="$JAVA_HOME/bin:$PATH"' >> ~/.bashrc
 source ~/.bashrc
 ```
@@ -180,7 +178,7 @@ java --version
 ```
 
 - [ ] **JAVA_HOME** prints a path.
-- [ ] Both version commands show **17** or higher.
+- [ ] Both version commands show **25**.
 
 ## 6. Download Kafka
 
@@ -193,9 +191,9 @@ Use the commands below to:
 ```shell
 cd ~
 
-curl -O https://downloads.apache.org/kafka/4.2.0/kafka_2.13-4.2.0.tgz
+curl -O https://downloads.apache.org/kafka/4.4.0/kafka_2.13-4.4.0.tgz
 
-ls -la kafka_2.13-4.2.0.tgz
+ls -la kafka_2.13-4.4.0.tgz
 ```
 
 Expected output: File listed at approximately 136 MB.
@@ -203,7 +201,7 @@ Expected output: File listed at approximately 136 MB.
 **If the download fails**, try the mirror:
 
 ```shell
-curl -O https://archive.apache.org/dist/kafka/4.2.0/kafka_2.13-4.2.0.tgz
+curl -O https://archive.apache.org/dist/kafka/4.4.0/kafka_2.13-4.4.0.tgz
 ```
 
 ## 7. Extract and Set Up Kafka
@@ -218,11 +216,11 @@ Run the commands below one at a time to:
 6. verify by listing contents of bin dir (first 10 lines)
 
 ```shell
-tar -xzf kafka_2.13-4.2.0.tgz
+tar -xzf kafka_2.13-4.4.0.tgz
 
 rm -rf kafka
 
-mv kafka_2.13-4.2.0 kafka
+mv kafka_2.13-4.4.0 kafka
 
 cd ~/kafka
 

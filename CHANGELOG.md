@@ -11,6 +11,8 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ## [Unreleased]
 
+- Updated instructions to Java 25.
+
 ---
 
 ## [0.1.0] - 2026-12-06
@@ -65,35 +67,34 @@ Follow these steps exactly when creating a new release.
 
 ### Task 2. Set Up & Validate
 
+Recommended on Windows. Keep tools updated and check Markdown (requires extra tooling).
+
 ```shell
-# Recommended: Keep uv current
-uv self update
-
-# Recommended on Windows: Keep git current
 git update-git-for-windows
-
-# Update GitHub Actions and pin all action references to immutable SHAs
-uvx gha-tools autoupdate --pin=all -s specific --write .github/workflows
-
-# Then audit the resulting GitHub configuration for security findings
-uvx zizmor@latest .github/
-# one informational/ignored and some suppressed are still fine
-
-# Validate CITATION
-uvx cffconvert --validate
-
-# Recommended, validate pyproject.toml
-uvx --with packaging validate-pyproject pyproject.toml
-
-# Recommended, requires Node.js
+uv self update
+uvx pup-clean@latest
+uvx pup-clean@latest --delete
 npx markdownlint-cli2 --fix
 ```
 
+Required. Update GitHub Actions and
+pin all action references to specific vx.y.z SHAs.
+Then audit the resulting GitHub configuration
+for security findings.
+Informational/ignored and some suppressed are fine.
+
 ```shell
-# Get situated, if Windows
-.\sit.ps1
-# Get situated, if Mac/linux
-bash sit.sh
+uvx gha-tools@latest autoupdate --pin=all -s specific --write .github/workflows
+uvx zizmor@latest .github/
+```
+
+Always last. Get situated for release.
+If Mac/linux, use `bash sit.sh`.
+
+```shell
+./sit.ps1
+uvx cffconvert --validate
+uvx --with packaging validate-pyproject pyproject.toml
 ```
 
 Recommended. Check docs. CTRL+c to quit.
