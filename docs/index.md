@@ -72,7 +72,7 @@ for code. -->
 </svg>
 
 <div class="ap-hero-text">
-  <p class="ap-kicker">Applied Python</p>
+  <p class="ap-kicker">Professional Analytics</p>
   <h1>Kafka.</h1>
   <p class="ap-lede">A local message broker for streaming projects.
   Install once; start and stop it each work session.</p>
@@ -138,7 +138,7 @@ By the end of setting up a Kafka project you will have:
 ## Working on a Kafka Project
 
 Project instructions are provided with the project.
-Use the [EPIC Workflows](https://applied-python.github.io/epic/)
+Use the [EPIC Workflows](https://professional-analytics.github.io/epic/)
 to explore, modify, and build on a project.
 
 ## After Finishing a Work Session

@@ -27,10 +27,10 @@
 # ============================================================
 
 [project]
-site_name = "Applied Python | Kafka"
-site_url = "https://applied-python.github.io/kafka/"
-repo_url = "https://github.com/applied-python/kafka"
-repo_name = "applied-python/kafka"
+site_name = "Professional Analytics | Kafka"
+site_url = "https://professional-analytics.github.io/kafka/"
+repo_url = "https://github.com/professional-analytics/kafka"
+repo_name = "professional-analytics/kafka"
 site_description = "Install, start, and manage Apache Kafka locally for Python streaming data projects."
 docs_dir = "docs"
 site_dir = "site" # WHY: Generated output; ignored by Git.
@@ -38,10 +38,10 @@ edit_uri = "edit/main/docs/" # WHY: "Edit this page" links to GitHub.
 
 extra_css = [
     "stylesheets/extra.css",
-    "stylesheets/applied-python.css", # WHY: Shared Applied Python look and OS picker.
+    "stylesheets/professional-analytics.css", # WHY: Shared Professional Analytics look and OS picker.
 ]
 extra_javascript = [
-    "javascripts/applied-python.js", # WHY: OS picker, progress, and animation controls.
+    "javascripts/professional-analytics.js", # WHY: OS picker, progress, and animation controls.
     "javascripts/read-aloud.js",     # WHY: Optional Read Aloud.
     "javascripts/concept-quiz.js",   # WHY: Optional Concept Quiz.
     "javascripts/view-analytics.js", # WHY: Optional View Analytics.
@@ -62,11 +62,11 @@ nav = [
 
 [project.extra.analytics]
 provider = "google"
-property = "G-YV5GSEDP3R" # WHY: Applied Python GA4 Measurement ID (shared with setup).
+property = "G-YV5GSEDP3R" # WHY: Professional Analytics GA4 Measurement ID (shared with setup).
 
 [project.extra]
 social = [
-    { icon = "fontawesome/brands/github", link = "https://github.com/applied-python/kafka" },
+    { icon = "fontawesome/brands/github", link = "https://github.com/professional-analytics/kafka" },
 ]
 
 # WHY: Same Markdown extensions as setup; snippets needs this table,

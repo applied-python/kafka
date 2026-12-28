@@ -22,10 +22,10 @@ Replaces the Kafka pages in pro-analytics-02.
 
 ### Added
 
-- Established Applied Python Kafka as a shared, task-based guide
+- Established Professional Analytics Kafka as a shared, task-based guide
   for streaming data projects.
 - Preserved the Kafka instructions from pro-analytics-02.
-- Same look and features as Applied Python Setup
+- Same look and features as Professional Analytics Setup
   (appearance options, operating system picker, copy buttons).
 - Task pages grouped by when they are needed:
   once per computer (Windows WSL, Install Kafka),
@@ -127,7 +127,7 @@ git push origin :refs/tags/vX.Z.Y
 
 ## Links
 
-[Unreleased]: https://github.com/applied-python/kafka/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/applied-python/kafka/releases/tag/v0.1.0
+[Unreleased]: https://github.com/professional-analytics/kafka/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/professional-analytics/kafka/releases/tag/v0.1.0
 
 <!-- markdownlint-enable MD024 -->

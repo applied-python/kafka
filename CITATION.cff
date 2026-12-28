@@ -10,7 +10,7 @@ cff-version: "1.2.0"
 message: "If you use this work, please cite it using the metadata in CITATION.cff."
 type: software
 
-title: "Applied Python Kafka"
+title: "Professional Analytics Kafka"
 version: "0.1.0"
 date-released: "2026-12-06"
 
@@ -20,12 +20,12 @@ authors:
     orcid: "https://orcid.org/0000-0001-6165-7389"
     affiliation: "Northwest Missouri State University, USA"
 
-repository-code: "https://github.com/applied-python/kafka/"
-url: "https://applied-python.github.io/kafka/"
+repository-code: "https://github.com/professional-analytics/kafka/"
+url: "https://professional-analytics.github.io/kafka/"
 license: MIT
 
 abstract: |
-  Applied Python Kafka provides reusable, cross-platform guidance
+  Professional Analytics Kafka provides reusable, cross-platform guidance
   for working with Apache Kafka in professional Python projects.
   The guide covers local installation and configuration,
   Windows Subsystem for Linux (WSL2), broker startup and shutdown,
@@ -35,7 +35,7 @@ abstract: |
 
 keywords:
   - python
-  - applied-python
+  - professional-analytics
   - professional-python
   - apache-kafka
   - streaming-data

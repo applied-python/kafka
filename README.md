@@ -1,4 +1,4 @@
-# Applied Python: Kafka
+# Professional Analytics: Kafka
 
 <!-- README opening order
 
@@ -14,16 +14,16 @@
 10. License
 -->
 
-[![Docs Site](https://img.shields.io/badge/docs-site-blue?logo=github)](https://applied-python.github.io/kafka/)
-[![Python 3.15](https://img.shields.io/badge/python-3.15%2B-blue?logo=python)](https://github.com/applied-python/kafka/blob/main/pyproject.toml)
+[![Docs Site](https://img.shields.io/badge/docs-site-blue?logo=github)](https://professional-analytics.github.io/kafka/)
+[![Python 3.15](https://img.shields.io/badge/python-3.15%2B-blue?logo=python)](https://github.com/professional-analytics/kafka/blob/main/pyproject.toml)
 [![uv managed](https://img.shields.io/badge/uv-managed-DE5FE9)](https://docs.astral.sh/uv/)
 [![Zensical docs](https://img.shields.io/badge/Zensical-docs-purple)](https://zensical.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
 
-[![CI Status](https://github.com/applied-python/kafka/actions/workflows/ci-python-zensical.yml/badge.svg?branch=main)](https://github.com/applied-python/kafka/actions/workflows/ci-python-zensical.yml)
-[![Deploy Docs](https://github.com/applied-python/kafka/actions/workflows/deploy-zensical-ga-ai.yml/badge.svg?branch=main)](https://github.com/applied-python/kafka/actions/workflows/deploy-zensical-ga-ai.yml)
-[![Check Links](https://github.com/applied-python/kafka/actions/workflows/links.yml/badge.svg?branch=main)](https://github.com/applied-python/kafka/actions/workflows/links.yml)
-[![Dependabot](https://img.shields.io/badge/Dependabot-enabled-brightgreen.svg)](https://github.com/applied-python/kafka/security)
+[![CI Status](https://github.com/professional-analytics/kafka/actions/workflows/ci-python-zensical.yml/badge.svg?branch=main)](https://github.com/professional-analytics/kafka/actions/workflows/ci-python-zensical.yml)
+[![Deploy Docs](https://github.com/professional-analytics/kafka/actions/workflows/deploy-zensical-ga-ai.yml/badge.svg?branch=main)](https://github.com/professional-analytics/kafka/actions/workflows/deploy-zensical-ga-ai.yml)
+[![Check Links](https://github.com/professional-analytics/kafka/actions/workflows/links.yml/badge.svg?branch=main)](https://github.com/professional-analytics/kafka/actions/workflows/links.yml)
+[![Dependabot](https://img.shields.io/badge/Dependabot-enabled-brightgreen.svg)](https://github.com/professional-analytics/kafka/security)
 
 > Install, start, and manage Apache Kafka locally for Python streaming data projects.
 
@@ -35,7 +35,7 @@ then a concise scope statement.
 
 ## Kafka Guide
 
-[**Get Ready**](https://applied-python.github.io/kafka/)
+[**Get Ready**](https://professional-analytics.github.io/kafka/)
 
 Install, start, and manage a local Apache Kafka broker
 on Windows (using WSL2), macOS, or Linux.
@@ -54,16 +54,16 @@ Reuse the operating workflows for each Kafka project.
 
 The guide supports students, instructors, and practitioners.
 
-Complete [Applied Python Setup](https://applied-python.github.io/setup/)
+Complete [Professional Analytics Setup](https://professional-analytics.github.io/setup/)
 before working with Python projects.
 
-Use [EPIC Workflows](https://applied-python.github.io/epic/)
+Use [EPIC Workflows](https://professional-analytics.github.io/epic/)
 for professional Python project work.
 
 ## Requirements
 
 No setup is required to view or use the
-[guide](https://applied-python.github.io/kafka/).
+[guide](https://professional-analytics.github.io/kafka/).
 
 ## Key Files
 
@@ -91,7 +91,7 @@ WHY: Support correct citation and attribution.
 
 ## Documentation
 
-[Documentation (The Guide)](https://applied-python.github.io/kafka/)
+[Documentation (The Guide)](https://professional-analytics.github.io/kafka/)
 
 ## License
 

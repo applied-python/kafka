@@ -1,1 +1,1 @@
-"""Applied Python Kafka guide: helper modules for building the docs site."""
+"""Professional Analytics Kafka guide: helper modules for building the docs site."""

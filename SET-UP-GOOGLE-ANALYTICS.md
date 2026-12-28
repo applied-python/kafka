@@ -62,7 +62,7 @@ Click Edit and for Attribute conditions, try something like this with the
 list of organizations.
 
 ```text
-assertion.repository_owner in ['denisecase', 'applied-python'] && ...
+assertion.repository_owner in ['denisecase', 'professional-analytics'] && ...
 ```
 
 For [Google Cloud Service Accounts](https://console.cloud.google.com/iam-admin/serviceaccounts/)
@@ -71,7 +71,7 @@ For [Google Cloud Service Accounts](https://console.cloud.google.com/iam-admin/s
 Add a `Workload Identity User` for each repo, something like this:
 
 ```text
-principalSet://iam.googleapis.com/projects/<projectid>/locations/global/workloadIdentityPools/github-actions/attribute.repository/applied-python/<repo>
+principalSet://iam.googleapis.com/projects/<projectid>/locations/global/workloadIdentityPools/github-actions/attribute.repository/professional-analytics/<repo>
 ```
 
 ## Google Analytics Links
@@ -83,7 +83,7 @@ principalSet://iam.googleapis.com/projects/<projectid>/locations/global/workload
 
 Use the analytics/web/ link above to create an account for your github.io (pages) account).
 
-For example, I created an account for: applied-python.github.io.
+For example, I created an account for: professional-analytics.github.io.
 
 GA app (analytics.google.com)
 / Admin (gear icon lower left)
@@ -249,7 +249,7 @@ Then run:
 gcloud iam service-accounts add-iam-policy-binding "$GA_SERVICE_ACCOUNT" \
   --project="$GA_PROJECT_ID" \
   --role="roles/iam.workloadIdentityUser" \
-  --member="principalSet://iam.googleapis.com/projects/${GA_PROJECT_NUMBER}/locations/global/workloadIdentityPools/github-actions/attribute.repository/applied-python/setup"
+  --member="principalSet://iam.googleapis.com/projects/${GA_PROJECT_NUMBER}/locations/global/workloadIdentityPools/github-actions/attribute.repository/professional-analytics/setup"
 ```
 
 This grants the repository permission to impersonate `ga4-reader`.
@@ -267,7 +267,7 @@ Confirm the output includes:
 
 - Role: `roles/iam.workloadIdentityUser`
 - A member ending with:
-  `/attribute.repository/applied-python/setup`
+  `/attribute.repository/professional-analytics/setup`
 
 ## Task 3. Verify Deploy Workflow
 

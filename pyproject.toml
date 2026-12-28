@@ -45,7 +45,7 @@ authors = [{ name = "Denise Case" }]
 
 # === 3. PROJECT DISCOVERY ===
 keywords = [
-    "applied-python",
+    "professional-analytics",
     "professional-python",
     "kafka",
     "streaming-data",
@@ -85,11 +85,11 @@ dependencies = [
 ]
 
 # === 5. PROJECT URLS ===
-urls.Changelog = "https://github.com/applied-python/kafka/blob/main/CHANGELOG.md"
-urls.Documentation = "https://applied-python.github.io/kafka/"
-urls.Homepage = "https://github.com/applied-python/kafka"
-urls.Issues = "https://github.com/applied-python/kafka/issues"
-urls.Repository = "https://github.com/applied-python/kafka"
+urls.Changelog = "https://github.com/professional-analytics/kafka/blob/main/CHANGELOG.md"
+urls.Documentation = "https://professional-analytics.github.io/kafka/"
+urls.Homepage = "https://github.com/professional-analytics/kafka"
+urls.Issues = "https://github.com/professional-analytics/kafka/issues"
+urls.Repository = "https://github.com/professional-analytics/kafka"
 
 # === 6. PROJECT SCRIPTS ===
 # Enables running the CLI with uvx
