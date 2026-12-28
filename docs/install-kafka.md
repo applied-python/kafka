@@ -271,25 +271,26 @@ grep -q "^advertised.listeners" ~/kafka/config/server.properties \
   && sed -i 's|^advertised.listeners=.*|advertised.listeners=PLAINTEXT://localhost:9092|' ~/kafka/config/server.properties \
   || echo "advertised.listeners=PLAINTEXT://localhost:9092" >> ~/kafka/config/server.properties
 
-clear
-
 cat ~/kafka/config/server.properties
+
+cat /tmp/kraft-combined-logs/meta.properties
 ```
 
 ## Verification
 
 Celebrate if you see the expected output:
-a UUID printed, then **Formatting /tmp/kraft-combined-logs** like this:
+lines like these at the end (your two ID values will be different):
 
 ```text
-Bootstrap metadata: BootstrapMetadata(records=[ApiMessageAndVersion(FeatureLevelRecord(name='metadata.version', featureLevel=29) at version 0), ApiMessageAndVersion(FeatureLevelRecord(name='eligible.leader.replicas.version', featureLevel=1) at version 0), ApiMessageAndVersion(FeatureLevelRecord(name='group.version', featureLevel=1) at version 0), ApiMessageAndVersion(FeatureLevelRecord(name='share.version', featureLevel=1) at version 0), ApiMessageAndVersion(FeatureLevelRecord(name='streams.version', featureLevel=1) at version 0), ApiMessageAndVersion(FeatureLevelRecord(name='transaction.version', featureLevel=2) at version 0)], metadataVersionLevel=29, source=format command)
-Formatting dynamic metadata voter directory /tmp/kraft-combined-logs with metadata.version 4.2-IV1.
+cluster.id=SJN2qQhNQo21qqiuTF08aa
+directory.id=_rPb2joAQ3O1PoGy3mPqHH
+node.id=1
+version=1
 ```
 
 - [ ] A Cluster ID was printed.
-- [ ] Formatting reported **/tmp/kraft-combined-logs**.
-- [ ] **server.properties** shows the updated **listeners** and **advertised.listeners** lines.
+- [ ] The last command shows a **cluster.id** line.
 
 If things don't work, try a web search or LLM AI.
-Share your commands, results, and screenshots in the course discussions
-and we can help.
+Share your commands, results, and screenshots
+in the course discussions and we can help.
