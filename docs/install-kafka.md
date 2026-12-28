@@ -226,7 +226,7 @@ cd ~/kafka
 
 chmod +x bin/*.sh
 
-ls bin/ | head -10
+ls bin/ | head -40
 ```
 
 Expected output:
