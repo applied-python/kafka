@@ -25,7 +25,7 @@
 [![Check Links](https://github.com/professional-analytics/kafka/actions/workflows/links.yml/badge.svg?branch=main)](https://github.com/professional-analytics/kafka/actions/workflows/links.yml)
 [![Dependabot](https://img.shields.io/badge/Dependabot-enabled-brightgreen.svg)](https://github.com/professional-analytics/kafka/security)
 
-> Install, start, and manage Apache Kafka locally for Python streaming data projects.
+> Start and manage Apache Kafka locally for Python streaming data projects.
 
 <!--
 REQ: Title, badges, and positioning statement appear before anything else.
@@ -37,28 +37,22 @@ then a concise scope statement.
 
 [**Get Ready**](https://professional-analytics.github.io/kafka/)
 
-Install, start, and manage a local Apache Kafka broker
+Start and manage a local Apache Kafka broker
 on Windows (using WSL2), macOS, or Linux.
 
 ## Overview and Scope
 
-This repository provides reusable, cross-platform guidance
-for working with Apache Kafka in professional Python projects.
-
-- Install and configure Kafka locally.
-- Start and stop Kafka and manage topics.
-- Work with multiple terminals, producers, and consumers.
-
-Complete installation once per computer.
-Reuse the operating workflows for each Kafka project.
-
 The guide supports students, instructors, and practitioners.
 
-Complete [Professional Analytics Setup](https://professional-analytics.github.io/setup/)
-before working with Python projects.
+Once per computer:
 
-Use [EPIC Workflows](https://professional-analytics.github.io/epic/)
-for professional Python project work.
+- [Set Up Python](https://professional-analytics.github.io/setup/)
+- [Set Up Kafka](https://professional-analytics.github.io/kafka-setup/)
+
+For each project:
+
+- [Python Workflows (EPIC)](https://professional-analytics.github.io/epic/)
+- [Kafka Workflows (this guide)](https://professional-analytics.github.io/kafka/)
 
 ## Requirements
 

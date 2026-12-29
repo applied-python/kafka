@@ -51,8 +51,6 @@ extra_javascript = [
 
 nav = [
     { "Home" = "index.md" },
-    { "Windows: WSL" = "windows-wsl.md" },
-    { "Install Kafka" = "install-kafka.md" },
     { "Manage Terminals" = "many-terminals.md" },
     { "Start Kafka" = "start-kafka.md" },
     { "Create a Topic" = "create-topic.md" },

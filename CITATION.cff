@@ -27,8 +27,7 @@ license: MIT
 abstract: |
   Professional Analytics Kafka provides reusable, cross-platform guidance
   for working with Apache Kafka in professional Python projects.
-  The guide covers local installation and configuration,
-  Windows Subsystem for Linux (WSL2), broker startup and shutdown,
+  The guide covers broker startup and shutdown,
   topic management, and multiple-terminal workflows
   for producers and consumers. It supports practitioners
   with varying levels of computing experience.

@@ -2,9 +2,30 @@
 title: "Manage Terminals"
 ---
 
-<!-- On a page that could be read aloud,
-use two asterisks instead of backticks
-for code. -->
+<!-- Authoring and maintenance guidelines:
+- On a page that could be read aloud,
+  use two asterisks instead of backticks for code.
+- Keep instructions general and reusable across projects.
+- Avoid course-specific references.
+- Preserve instructional details, e.g., change directory (cd).
+- Group numbered instructions together, followed by commands.
+- Instruct users to run one command at a time.
+- Separate individual commands with a blank line.
+- Keep multiline commands together without blank lines.
+- Explain command chaining when introduced.
+- Prefer standard, portable syntax.
+- Minimize OS-specific branches and user decisions.
+- Avoid brittle duplication of command arguments in prose.
+- Keep version numbers consistent for global find and replace.
+- Prefer safe, reliable, idempotent operations.
+- Protect existing installations, configurations, and data.
+- Preserve tested commands unless a change is necessary.
+- Make minimal edits. Avoid unnecessary prose.
+- Do not assume prior page.
+- Make opening assumptions / instructions safe to repeat.
+- Preserve terminal names across pages:
+  kafka, topic, producer, consumer.
+-->
 
 <p class="ap-step">Each work session</p>
 

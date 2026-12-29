@@ -11,7 +11,14 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ## [Unreleased]
 
+---
+
+## [0.2.0] - 2026-12-29
+
 - Updated instructions to Java 25.
+- Extracted one-time Kafka setup instructions into
+  [Professional Analytics Set Up Kafka](https://professional-analytics.github.io/kafka-setup/).
+- Retained Kafka operating workflows in this repository.
 
 ---
 
@@ -127,7 +134,8 @@ git push origin :refs/tags/vX.Z.Y
 
 ## Links
 
-[Unreleased]: https://github.com/professional-analytics/kafka/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/professional-analytics/kafka/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/professional-analytics/kafka/releases/tag/v0.2.0
 [0.1.0]: https://github.com/professional-analytics/kafka/releases/tag/v0.1.0
 
 <!-- markdownlint-enable MD024 -->

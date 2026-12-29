@@ -5,9 +5,30 @@ hide:
   - toc
 ---
 
-<!-- On a page that could be read aloud,
-use two asterisks instead of backticks
-for code. -->
+<!-- Authoring and maintenance guidelines:
+- On a page that could be read aloud,
+  use two asterisks instead of backticks for code.
+- Keep instructions general and reusable across projects.
+- Avoid course-specific references.
+- Preserve instructional details, e.g., change directory (cd).
+- Group numbered instructions together, followed by commands.
+- Instruct users to run one command at a time.
+- Separate individual commands with a blank line.
+- Keep multiline commands together without blank lines.
+- Explain command chaining when introduced.
+- Prefer standard, portable syntax.
+- Minimize OS-specific branches and user decisions.
+- Avoid brittle duplication of command arguments in prose.
+- Keep version numbers consistent for global find and replace.
+- Prefer safe, reliable, idempotent operations.
+- Protect existing installations, configurations, and data.
+- Preserve tested commands unless a change is necessary.
+- Make minimal edits. Avoid unnecessary prose.
+- Do not assume prior page.
+- Make opening assumptions / instructions safe to repeat.
+- Preserve terminal names across pages:
+  kafka, topic, producer, consumer.
+-->
 
 <div class="ap-hero">
 
@@ -17,16 +38,16 @@ for code. -->
      xmlns="http://www.w3.org/2000/svg"
      aria-hidden="true"
      focusable="false">
-  <defs>
-    <filter id="ap-glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-  </defs>
+<defs>
+<filter id="ap-glow" x="-50%" y="-50%" width="200%" height="200%">
+<feGaussianBlur stdDeviation="3" result="blur"/>
+<feMerge>
+<feMergeNode in="blur"/>
+<feMergeNode in="blur"/>
+<feMergeNode in="SourceGraphic"/>
+</feMerge>
+</filter>
+</defs>
 
   <g class="ap-links">
     <path d="M440 130 L560 40 L720 60 L860 90 L1060 80 L1200 110"/>
@@ -74,8 +95,9 @@ for code. -->
 <div class="ap-hero-text">
   <p class="ap-kicker">Professional Analytics</p>
   <h1>Kafka.</h1>
-  <p class="ap-lede">A local message broker for streaming projects.
-  Install once; start and stop it each work session.</p>
+  <p class="ap-lede">Stream messages.
+  Use a four-terminal workflow
+  to manage Kafka for each project.</p>
 </div>
 
 <button type="button" class="ap-animation-toggle" hidden>Pause animation</button>
@@ -88,40 +110,26 @@ Apache Kafka is a message broker used in streaming data projects.
 It runs as a local service on your machine and must be installed and
 running before the Python producers or consumers can work.
 
-This setup is done once and reused across all streaming projects.
-If Kafka is already installed and working on your machine, skip to
-[Start Kafka](start-kafka.md).
+Before you start, complete [Set Up Kafka](https://professional-analytics.github.io/kafka-setup/)
+once per computer.
+If Kafka is already installed and working, continue with the tasks below.
 
-<div class="ap-os" data-os="windows" markdown>
+## Kafka Workflows
 
-!!! note "Windows: start with WSL"
+Before working with Kafka, complete
+[Set Up Kafka](https://professional-analytics.github.io/kafka-setup/).
 
-    Kafka runs in **WSL** (Windows Subsystem for Linux) on Windows.
-    Read [Windows and WSL](windows-wsl.md) first.
-    The setup steps are the same, but the terminal environment is different.
+By the end of preparing a Kafka project you will have:
 
-</div>
-
-## Set Up
-
-By the end of setting up a Kafka project you will have:
-
-- Kafka installed and configured on your machine
 - The Kafka broker running as a local service
 - A topic created for your project (used to broker messages)
 - **Four terminals** open and ready:
-    1. Kafka broker running (tab name: **kafka**)
-    2. Kafka topic management (tab name: **topics**)
-    3. Producer ready to send messages (tab name: **producer**)
-    4. Consumer ready to receive messages (tab name: **consumer**)
+  1. Kafka broker running (tab name: **kafka**)
+  2. Kafka topic management (tab name: **topics**)
+  3. Producer ready to send messages (tab name: **producer**)
+  4. Consumer ready to receive messages (tab name: **consumer**)
 
 ## Tasks
-
-### Once per computer
-
-- [Windows and WSL](windows-wsl.md) (Windows only): install WSL.
-- [Install Kafka](install-kafka.md): download and configure Kafka.
-  Once successful, we don't need to do this again.
 
 ### Each work session
 
@@ -151,14 +159,14 @@ Streaming analytics can keep running indefinitely.
 
 ## Troubleshooting
 
-Kafka setup is the step where most issues occur.
-Common problems include:
+Common Kafka workflow problems include:
 
 - Kafka not found in PATH
 - Port 9092 already in use
-- WSL not installed or not configured (Windows)
-- Java not installed
+- Kafka broker not running
 
-When issues occur, share a screenshot of the error in the course channel.
-Include the command you ran and the full error message.
-Working through setup issues is part of the course.
+For installation problems, see
+[Set Up Kafka](https://professional-analytics.github.io/kafka-setup/).
+
+If things don't work, try a web search or an AI assistant.
+When asking for help, share your commands, results, and screenshots.

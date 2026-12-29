@@ -2,15 +2,36 @@
 title: "Start Kafka"
 ---
 
-<!-- On a page that could be read aloud,
-use two asterisks instead of backticks
-for code. -->
+<!-- Authoring and maintenance guidelines:
+- On a page that could be read aloud,
+  use two asterisks instead of backticks for code.
+- Keep instructions general and reusable across projects.
+- Avoid course-specific references.
+- Preserve instructional details, e.g., change directory (cd).
+- Group numbered instructions together, followed by commands.
+- Instruct users to run one command at a time.
+- Separate individual commands with a blank line.
+- Keep multiline commands together without blank lines.
+- Explain command chaining when introduced.
+- Prefer standard, portable syntax.
+- Minimize OS-specific branches and user decisions.
+- Avoid brittle duplication of command arguments in prose.
+- Keep version numbers consistent for global find and replace.
+- Prefer safe, reliable, idempotent operations.
+- Protect existing installations, configurations, and data.
+- Preserve tested commands unless a change is necessary.
+- Make minimal edits. Avoid unnecessary prose.
+- Do not assume prior page.
+- Make opening assumptions / instructions safe to repeat.
+- Preserve terminal names across pages:
+  kafka, topic, producer, consumer.
+-->
 
 <p class="ap-step">Each work session</p>
 
 # Start Kafka Message Broker Service
 
-> Start **Apache Kafka 4.2** locally.
+> Start **Apache Kafka** locally.
 
 <details markdown>
 <summary>Why?</summary>
@@ -35,7 +56,7 @@ because closing the terminal automatically stops the local Kafka service.
 
 ## Before You Start
 
-1. Complete [Install Kafka](install-kafka.md) successfully.
+1. Complete [Set Up Kafka](https://professional-analytics.github.io/kafka-setup/) successfully.
 2. In the project, copy **.env.example** (committed) to **.env**
    (not committed, possible secrets).
 
@@ -90,7 +111,7 @@ echo "$JAVA_HOME"
 
 If you get **java: command not found**,
 Java is not installed or not on your PATH.
-Work through [Install Kafka](install-kafka.md) and verify each step.
+Work through [Set Up Kafka](https://professional-analytics.github.io/kafka-setup/) and verify each step.
 The remaining steps will not work until
 **java --version** returns a number.
 
