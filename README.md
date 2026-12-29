@@ -71,6 +71,18 @@ No setup is required to view or use the
 If curious about the supporting files, see
 [this explainer site](https://pup-pack.github.io/professional-python-project-explainer/).
 
+## Optional: Add Google Analytics (Page View Data)
+
+To add page view data, see [SET-UP-GOOGLE-ANALYTICS](<[./SET-UP-GOOGLE-ANALYTICS.md](https://github.com/professional-analytics/.github/blob/main/SET-UP-GOOGLE-ANALYTICS.md)>).
+
+To view generated data, see the published
+[view-analytics.json](https://professional-analytics.github.io/kafka/assets/data/view-analytics.json).
+
+## Optional: Add Integrated AI Assistant
+
+To add an integrated AI assistant,
+see [SET-UP-INTEGRATED-AI](<[./SET-UP-INTEGRATED-AI.md](https://github.com/professional-analytics/.github/blob/main/SET-UP-INTEGRATED-AI.md)>).
+
 ## Annotations
 
 [.annotations/annotations.md](./.annotations/annotations.md)
