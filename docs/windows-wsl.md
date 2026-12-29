@@ -22,6 +22,8 @@ for code. -->
 
 </div>
 
+<div class="ap-os" data-os="win" markdown>
+
 ## What is WSL?
 
 **WSL** (Windows Subsystem for Linux) lets you run a Linux terminal
@@ -90,3 +92,5 @@ wsl
 ## Next
 
 Continue with [Install Kafka](install-kafka.md).
+
+</div>
