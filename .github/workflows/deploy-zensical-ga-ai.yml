@@ -45,4 +45,4 @@ permissions:
 jobs:
   deploy-docs:
     name: Call Professional Analytics Docs Deploy
-    uses: professional-analytics/.github/.github/workflows/deploy-zensical-ga-ai.yml@REPLACE_WITH_COMMIT_SHA
+    uses: professional-analytics/.github/.github/workflows/deploy-zensical-ga-ai.yml@56c2e4725accb19661a8d8ddfa373b3cfff55ea4dc9f4a841e26e0365c151194
