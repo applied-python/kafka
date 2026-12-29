@@ -75,7 +75,7 @@ wsl
 
 Your prompt will change to something like **username@DESKTOP:~$**.
 
-**IMPORTANT:** Do all steps below in this WSL terminal.
+<mark>**IMPORTANT:** Do all steps below in this WSL terminal.</mark>
 
 </div>
 
