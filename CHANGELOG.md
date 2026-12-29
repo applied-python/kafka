@@ -79,6 +79,8 @@ Recommended on Windows. Keep tools updated and check Markdown (requires extra to
 ```shell
 git update-git-for-windows
 uv self update
+
+$env:GITHUB_TOKEN = gh auth token
 uvx pup-clean@latest
 uvx pup-clean@latest --delete
 npx markdownlint-cli2 --fix
@@ -96,6 +98,7 @@ for security findings.
 Informational/ignored and some suppressed are fine.
 
 ```shell
+uvx pup-up@latest --write
 uvx gha-tools@latest autoupdate --pin=all -s specific --write .github/workflows
 uvx zizmor@latest .github/
 ```
@@ -107,7 +110,7 @@ If Mac/linux, use `bash sit.sh`.
 ./sit.ps1
 uvx cffconvert --validate
 uvx --with packaging validate-pyproject pyproject.toml
-uvx pup-check@latest
+uvx repo-census@latest
 ```
 
 Recommended. Check docs. CTRL+c to quit.
