@@ -57,13 +57,17 @@ On Windows, it runs inside WSL.
 Open PowerShell and run:
 
 ```powershell
-wsl --status
+wsl --list --verbose
 ```
 
-If you see a version and distribution name, WSL is already installed.
-Skip to [3. Verify WSL Works](#3-verify-wsl-works).
+If Ubuntu or Debian is the default distribution (marked with *)
+and its VERSION is 2, skip to
+[3. Verify WSL Works](#3-verify-wsl-works).
 
-If you see an error, continue with the installation steps.
+If no distribution is installed, continue with the installation steps.
+
+If you have another WSL configuration,
+see the [Microsoft WSL installation guide](https://learn.microsoft.com/windows/wsl/install).
 
 ## 2. Install WSL
 

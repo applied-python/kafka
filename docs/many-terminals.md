@@ -57,30 +57,32 @@ Terminals 3 and 4 are **PowerShell** terminals.
 
 </div>
 
-## Opening a New Terminal in VS Code
-
-From the VS Code menu, select **Terminal > New Terminal**.
-If **Terminal** is not visible, click the three dots (**...**).
-Or use the keyboard shortcut:
-<span class="ap-os" data-os="windows linux">**Ctrl** + **`** (backtick).</span>
-<span class="ap-os" data-os="mac">**Cmd** + **`** (backtick).</span>
-
-Each new terminal opens as a tab at the bottom of the screen.
-You can click the tab name to switch between terminals.
-Rename a terminal by right-clicking its tab and choosing **Rename**.
-
 ## 1. Open Terminal 1 to Start Kafka
 
-Open your first terminal and start Kafka.
-See [Start Kafka](start-kafka.md) for the exact command.
+If you already have a **kafka** terminal, use it.
+Otherwise:
+
+1. From the VS Code menu, select **Terminal > New Terminal**.
+   If **Terminal** is not visible, click the three dots (**...**).
+   Or press **Ctrl** + **Shift** + **backtick (`)**.
+2. Right-click the new terminal tab and choose **Rename**.
+3. Name it **kafka**.
+
+Each terminal appears as a tab at the bottom of the screen.
+Click the tab name to switch between terminals.
+
+If Kafka is not already running, follow [Start Kafka](start-kafka.md).
 
 Once Kafka is running, you do not need to watch this terminal.
 Leave it open in the background. **Do not close it.**
-Closing it stops Kafka.
+Closing the terminal stops the Kafka service.
 
 ## 2. Open Terminal 2 to Create a Topic
 
-Open a second terminal (**Terminal > New Terminal**).
+1. Open a second terminal (**Terminal > New Terminal**).
+2. Right-click the new terminal tab and choose **Rename**.
+3. Name it **topics**.
+
 Use this terminal to create, inspect, and delete a topic.
 See [Create a Topic](create-topic.md) for the exact commands.
 
@@ -88,7 +90,9 @@ Once your topic exists, you can close this terminal or leave it in the backgroun
 
 ## 3. Open Terminal 3 to Run the Producer
 
-Open a third terminal (**Terminal > New Terminal**).
+1. Open a third terminal (**Terminal > New Terminal**).
+2. Right-click the new terminal tab and choose **Rename**.
+3. Name it **producer**.
 
 --8<-- "windows-sac-guard.md"
 
@@ -100,7 +104,9 @@ uv run python -m streaming.kafka_producer_case
 
 ## 4. Open Terminal 4 to Run the Consumer
 
-Open a fourth terminal (**Terminal > New Terminal**).
+1. Open a fourth terminal (**Terminal > New Terminal**).
+2. Right-click the new terminal tab and choose **Rename**.
+3. Name it **consumer**.
 
 --8<-- "windows-sac-guard.md"
 
@@ -115,6 +121,9 @@ uv run python -m streaming.kafka_consumer_case
 Once Kafka is running and your topic exists,
 you want to watch the producer and consumer at the same time.
 Here are two ways to do that.
+
+<details markdown>
+<summary>Show the two ways</summary>
 
 ### Option A. Split the Terminal Panel (Simpler)
 
@@ -173,9 +182,14 @@ Use this when you want to focus entirely on watching messages flow.
 To go back to editing files, drag the terminal tabs back down to the terminal panel
 or open a file normally. VS Code will restore the editor area.
 
+</details>
+
 ## Recommendations
 
-- **Rename your terminals** so you always know which is which.
+<details markdown>
+<summary>Show tips</summary>
+
+- **Rename your terminals** so you know which is which.
   Right-click a terminal tab and choose **Rename**.
   Suggested names: **kafka**, **topics**, **producer**, **consumer**.
 - **Do not close Terminal 1 (Kafka)** until you are completely done for the session.
@@ -186,3 +200,5 @@ or open a file normally. VS Code will restore the editor area.
 - **Lost track of which terminal is which?**
   Click each tab and look at what command was last run.
   The terminal history stays visible until you close it.
+
+</details>

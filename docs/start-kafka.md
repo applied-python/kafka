@@ -57,21 +57,24 @@ because closing the terminal automatically stops the local Kafka service.
 ## Before You Start
 
 1. Complete [Set Up Kafka](https://professional-analytics.github.io/kafka-setup/) successfully.
-2. In the project, copy **.env.example** (committed) to **.env**
-   (not committed, possible secrets).
+2. Open your project folder in VS Code.
+3. If the project provides **.env.example** and you do not already have
+   **.env**, make a copy named **.env** in the same project folder.
+   Preserve existing settings in **.env**.
 
 <div class="ap-os" data-os="windows" markdown>
 
-**Windows only:** in **.env** and **.env.example**, uncomment this line
+**Windows only:** if your project provides the following setting,
+uncomment it in **.env** and **.env.example**
 by removing the leading **#**:
 
 ```text
 KAFKA_BROKER_ADDRESS_FAMILY=v6
 ```
 
-WHY: On Windows with WSL2, **localhost** resolves to **::1** (IPv6).
-The default **any** tries IPv4 first, which fails.
-Setting **v6** tells the Kafka client to use IPv6 directly.
+This setting addresses Windows-to-WSL2 connectivity issues
+that may occur when the Python Kafka client uses IPv4.
+Setting **v6** tells compatible Kafka clients to use IPv6 directly.
 
 Use **WSL** terminals for Kafka and topics.
 Use **PowerShell** terminals for the project, producers, and consumers.
@@ -115,26 +118,7 @@ Work through [Set Up Kafka](https://professional-analytics.github.io/kafka-setup
 The remaining steps will not work until
 **java --version** returns a number.
 
-## 3. Rebuild Cluster ID (As Needed)
-
-You must have Java installed and on the path.
-You must be in the **~/kafka** folder for these commands to work.
-Run each command by itself by pasting into your terminal
-and pressing **Enter** or **Return**. Inspect the output.
-
-```shell
-cd ~/kafka
-
-rm -rf /tmp/kraft-combined-logs
-
-KAFKA_CLUSTER_ID="$(bin/kafka-storage.sh random-uuid)"
-
-echo "Cluster ID: $KAFKA_CLUSTER_ID"
-
-bin/kafka-storage.sh format --standalone -t "$KAFKA_CLUSTER_ID" -c config/server.properties
-```
-
-## 4. Start Kafka Server
+## 3. Start Kafka Server
 
 ```shell
 cd ~/kafka
@@ -144,13 +128,14 @@ bin/kafka-server-start.sh config/server.properties
 
 ## Verification
 
-The last line of output should look something like this:
+Look for a line of output like this.
+Additional log messages may follow it.
 
 ```text
 [KafkaRaftServer nodeId=1] Kafka Server started (kafka.server.KafkaRaftServer)
 ```
 
-- [ ] The output ends with **Kafka Server started**.
+- [ ] The output includes **Kafka Server started**.
 
 !!! warning "Keep this terminal open and the service running"
 
@@ -174,24 +159,36 @@ See [Manage Terminals](many-terminals.md).
 <summary>Port 9092 already in use</summary>
 
 Another Kafka process may still be running.
-Find and stop it:
+Check whether Kafka is running in another terminal or VS Code window.
+
+If it is, you already have started a running Kafka broker. You can also follow [Stop Kafka](stop-kafka.md)
+and then restart the kafka broker service.
+
+If the port remains in use, identify the process using:
 
 ```shell
 sudo lsof -i :9092
-sudo kill <PID>
 ```
+
+Get help if you cannot identify the process.
 
 </details>
 
 <details markdown>
-<summary>Storage already formatted (re-running step 3)</summary>
+<summary>Kafka storage is missing or not formatted</summary>
 
-If you see **Log directory /tmp/kraft-combined-logs is already formatted**,
-either delete the directory and reformat, or skip formatting; it is already ready.
+Check the configured Kafka storage:
 
 ```shell
-rm -rf /tmp/kraft-combined-logs
-# then rerun the format command
+cd ~/kafka
+
+bin/kafka-storage.sh info -c config/server.properties
 ```
+
+If storage is missing after a new installation, see
+[Initialize Kafka Storage](https://professional-analytics.github.io/kafka-setup/set-up-kafka/#8-initialize-kafka-storage).
+
+If Kafka previously worked and you need to preserve existing data,
+get help before changing or formatting storage.
 
 </details>

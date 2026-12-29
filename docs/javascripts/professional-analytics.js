@@ -205,6 +205,14 @@ function initializeSetupProgress() {
         }
     }
 
+    container.querySelector(".ap-progress-clear")?.addEventListener("click", () => {
+        checkboxes.forEach((checkbox) => {
+            checkbox.checked = false;
+        });
+
+        updateProgress();
+    });
+
     container.dataset.initialized = "true";
     summary.hidden = false;
     updateProgress();

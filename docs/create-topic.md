@@ -51,7 +51,8 @@ consuming messages from that topic.
 
 ## 1. Open a New Terminal in VS Code
 
-From the VS Code menu, select **Terminal > New Terminal**.
+If you already have a terminal named **topics**, use it.
+Otherwise, select **Terminal > New Terminal** from the VS Code menu.
 If **Terminal** is not visible, click the three dots (**...**).
 
 <div class="ap-os" data-os="windows" markdown>

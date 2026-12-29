@@ -116,31 +116,20 @@ If Kafka is already installed and working, continue with the tasks below.
 
 ## Kafka Workflows
 
-Before working with Kafka, complete
-[Set Up Kafka](https://professional-analytics.github.io/kafka-setup/).
-
-By the end of preparing a Kafka project you will have:
-
-- The Kafka broker running as a local service
-- A topic created for your project (used to broker messages)
-- **Four terminals** open and ready:
-  1. Kafka broker running (tab name: **kafka**)
-  2. Kafka topic management (tab name: **topics**)
-  3. Producer ready to send messages (tab name: **producer**)
-  4. Consumer ready to receive messages (tab name: **consumer**)
-
-## Tasks
-
 ### Each work session
 
-- [Start Kafka](start-kafka.md): start the broker in its own terminal.
-- [Manage Terminals](many-terminals.md): open terminals
-  for the broker, topics, producer, and consumer.
-- [Stop Kafka](stop-kafka.md): shut down the broker cleanly when you finish.
+Start with [Manage Terminals](many-terminals.md).
+It takes you through **four terminals**, in this order:
+
+1. **kafka**: [Start Kafka](start-kafka.md) and leave it running.
+2. **topics**: [Create a Topic](create-topic.md) for your project, if it doesn't exist yet.
+3. **producer**: run the project's producer to send messages.
+4. **consumer**: run the project's consumer to receive messages.
+
+When you finish, [Stop Kafka](stop-kafka.md).
 
 ### Once per project, or as needed
 
-- [Create a Topic](create-topic.md): create the project's topic.
 - [Manage Topics](manage-topics.md): list, describe, and delete topics.
 
 ## Working on a Kafka Project
@@ -153,9 +142,11 @@ to explore, modify, and build on a project.
 
 Follow [Stop Kafka](stop-kafka.md)
 to shut down the broker cleanly when you finish a work session.
-Do not leave Kafka running.
-Streaming analytics can keep running indefinitely.
-**ALWAYS shut down** at the end of a work session.
+Streaming analytics can keep running indefinitely,
+so do not leave Kafka running by accident.
+If a project calls for a longer run, such as once an hour for a day,
+decide when it ends, keep the computer awake, and stop Kafka then.
+**ALWAYS shut down** when the work is done.
 
 ## Troubleshooting
 
