@@ -24,6 +24,10 @@
 [![Deploy Docs](https://github.com/professional-analytics/kafka/actions/workflows/deploy-zensical-ga-ai.yml/badge.svg?branch=main)](https://github.com/professional-analytics/kafka/actions/workflows/deploy-zensical-ga-ai.yml)
 [![Check Links](https://github.com/professional-analytics/kafka/actions/workflows/links.yml/badge.svg?branch=main)](https://github.com/professional-analytics/kafka/actions/workflows/links.yml)
 [![Dependabot](https://img.shields.io/badge/Dependabot-enabled-brightgreen.svg)](https://github.com/professional-analytics/kafka/security)
+[![CodeQL](https://github.com/professional-analytics/kafka/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/professional-analytics/kafka/actions/workflows/github-code-scanning/codeql)
+<!--
+[![Snyk Security](https://snyk.io/test/github/professional-analytics/kafka/badge.svg)](https://snyk.io/test/github/professional-analytics/kafka)
+-->
 
 > Start and manage Apache Kafka locally for Python streaming data projects.
 
