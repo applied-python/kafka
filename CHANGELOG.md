@@ -59,7 +59,7 @@ Replaces the Kafka pages in pro-analytics-02.
 
 - Configure GitHub Pages to deploy using GitHub Actions.
 - Configure Google Analytics following
-  [SET-UP-GOOGLE-ANALYTICS.md](./SET-UP-GOOGLE-ANALYTICS.md).
+  [SET-UP-GOOGLE-ANALYTICS.md](https://github.com/professional-analytics/.github/blob/main/SET-UP-GOOGLE-ANALYTICS.md).
 - Verify all deployment workflows succeed before tagging.
 
 ## Release Procedure (Required)
