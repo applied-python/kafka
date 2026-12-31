@@ -99,7 +99,7 @@ Once your topic exists, you can close this terminal or leave it in the backgroun
 This is where you will run the project's producer, for example:
 
 ```shell
-uv run python -m streaming.kafka_producer_case
+uv run python -m streaming.kafka_producer
 ```
 
 ## 4. Open Terminal 4 to Run the Consumer
@@ -113,7 +113,7 @@ uv run python -m streaming.kafka_producer_case
 This is where you will run the project's consumer, for example:
 
 ```shell
-uv run python -m streaming.kafka_consumer_case
+uv run python -m streaming.kafka_consumer
 ```
 
 ## Viewing the Producer and Consumer Side by Side
@@ -151,7 +151,7 @@ both visible at the same time at the bottom of the screen.
 │                    │                        │
 │  > uv run python   │  > uv run python       │
 │    -m streaming.   │    -m streaming.       │
-│    producer_case   │    consumer_case       │
+│    kafka_producer  │    kafka_consumer      │
 └────────────────────┴────────────────────────┘
 ```
 
