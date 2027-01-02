@@ -32,63 +32,51 @@ hide:
 
 <div class="ap-hero">
 
-<svg class="ap-network"
-     viewBox="0 0 1200 220"
-     preserveAspectRatio="xMaxYMid slice"
+<!-- Four terminals start in order: Kafka, Topic, Producer, Consumer. Then messages flow. -->
+<svg class="ap-art"
+     viewBox="340 6 312 162"
+     preserveAspectRatio="xMaxYMid meet"
      xmlns="http://www.w3.org/2000/svg"
      aria-hidden="true"
      focusable="false">
-<defs>
-<filter id="ap-glow" x="-50%" y="-50%" width="200%" height="200%">
-<feGaussianBlur stdDeviation="3" result="blur"/>
-<feMerge>
-<feMergeNode in="blur"/>
-<feMergeNode in="blur"/>
-<feMergeNode in="SourceGraphic"/>
-</feMerge>
-</filter>
-</defs>
-
-  <g class="ap-links">
-    <path d="M440 130 L560 40 L720 60 L860 90 L1060 80 L1200 110"/>
-    <path d="M500 220 L600 200 L640 120 L800 160 L980 150 L1120 180 L1200 160"/>
-    <path d="M560 40 L640 120 L700 190"/>
-    <path d="M720 60 L800 160 L900 210"/>
-    <path d="M860 90 L940 30 L1020 20 L1160 40 L1200 20"/>
-    <path d="M940 30 L980 150 L1060 80 L1160 40"/>
-    <path d="M800 160 L860 90"/>
-    <path d="M1060 80 L1120 180"/>
-    <path d="M700 190 L800 160"/>
-    <path d="M640 120 L720 60"/>
-  </g>
-
-  <g class="ap-pulses" filter="url(#ap-glow)">
-    <path pathLength="100" style="--d: 7s; --t: 0s"
-          d="M440 130 L560 40 L720 60 L860 90 L1060 80 L1200 110"/>
-    <path pathLength="100" style="--d: 9s; --t: -3s"
-          d="M500 220 L600 200 L640 120 L800 160 L980 150 L1120 180 L1200 160"/>
-    <path pathLength="100" style="--d: 6s; --t: -1.5s"
-          d="M860 90 L940 30 L1020 20 L1160 40 L1200 20"/>
-    <path pathLength="100" style="--d: 5s; --t: -4s"
-          d="M940 30 L980 150 L1060 80 L1160 40"/>
-    <path pathLength="100" style="--d: 4s; --t: -2s"
-          d="M720 60 L800 160 L900 210"/>
-  </g>
-
-  <g class="ap-nodes">
-    <circle cx="560" cy="40" r="2.5"/>
-    <circle cx="640" cy="120" r="2.5"/>
-    <circle cx="720" cy="60" r="2.5"/>
-    <circle cx="800" cy="160" r="2.5"/>
-    <circle cx="860" cy="90" r="2.5"/>
-    <circle cx="940" cy="30" r="2.5"/>
-    <circle cx="980" cy="150" r="2.5"/>
-    <circle cx="1060" cy="80" r="2.5"/>
-    <circle cx="1120" cy="180" r="2.5"/>
-    <circle cx="1160" cy="40" r="2.5"/>
-    <circle cx="700" cy="190" r="2.5"/>
-    <circle cx="600" cy="200" r="2.5"/>
-    <circle cx="1020" cy="20" r="2.5"/>
+  <g class="ap-cycle">
+    <path class="ap-line" d="M490 112 L524 68 M580 68 V102"/>
+    <g class="ap-show" style="--s: 3">
+      <rect class="ap-box" x="370" y="14" width="120" height="54" rx="6" stroke="var(--ap-c1)"/>
+      <circle cx="380" cy="24" r="2.5" fill="var(--ap-c1)"/>
+      <circle cx="389" cy="24" r="2.5" fill="#3d4643"/>
+      <circle cx="398" cy="24" r="2.5" fill="#3d4643"/>
+      <text class="ap-start" x="380" y="52">&gt; Kafka</text>
+      <rect class="ap-cursor" x="470" y="41" width="7" height="13" fill="var(--ap-c1)"/>
+    </g>
+    <g class="ap-show" style="--s: 13">
+      <rect class="ap-box" x="520" y="14" width="120" height="54" rx="6" stroke="var(--ap-c2)"/>
+      <circle cx="530" cy="24" r="2.5" fill="var(--ap-c2)"/>
+      <circle cx="539" cy="24" r="2.5" fill="#3d4643"/>
+      <circle cx="548" cy="24" r="2.5" fill="#3d4643"/>
+      <text class="ap-start" x="530" y="52">&gt; Topic</text>
+      <rect class="ap-cursor" x="620" y="41" width="7" height="13" fill="var(--ap-c2)"/>
+    </g>
+    <g class="ap-show" style="--s: 23">
+      <rect class="ap-box" x="370" y="102" width="120" height="54" rx="6" stroke="var(--ap-c3)"/>
+      <circle cx="380" cy="112" r="2.5" fill="var(--ap-c3)"/>
+      <circle cx="389" cy="112" r="2.5" fill="#3d4643"/>
+      <circle cx="398" cy="112" r="2.5" fill="#3d4643"/>
+      <text class="ap-start" x="380" y="140">&gt; Producer</text>
+      <rect class="ap-cursor" x="470" y="129" width="7" height="13" fill="var(--ap-c3)"/>
+    </g>
+    <g class="ap-show" style="--s: 33">
+      <rect class="ap-box" x="520" y="102" width="120" height="54" rx="6" stroke="var(--ap-c4)"/>
+      <circle cx="530" cy="112" r="2.5" fill="var(--ap-c4)"/>
+      <circle cx="539" cy="112" r="2.5" fill="#3d4643"/>
+      <circle cx="548" cy="112" r="2.5" fill="#3d4643"/>
+      <text class="ap-start" x="530" y="140">&gt; Consumer</text>
+      <rect class="ap-cursor" x="620" y="129" width="7" height="13" fill="var(--ap-c4)"/>
+    </g>
+    <circle class="ap-send" style="--s: 46" r="4.5" fill="var(--ap-c5)"/>
+    <circle class="ap-send" style="--s: 55" r="4.5" fill="var(--ap-c5)"/>
+    <circle class="ap-send" style="--s: 64" r="4.5" fill="var(--ap-c5)"/>
+    <circle class="ap-send" style="--s: 73" r="4.5" fill="var(--ap-c5)"/>
   </g>
 </svg>
 
