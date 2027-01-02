@@ -32,56 +32,54 @@ hide:
 
 <div class="ap-hero">
 
-<!-- Four terminals start in order: Kafka, Topic, Producer, Consumer. Then messages flow. -->
+<!-- Four terminals, always visible: Kafka, Topic, Producer, Consumer. Only the messages move. -->
 <svg class="ap-art"
      viewBox="340 6 312 162"
      preserveAspectRatio="xMaxYMid meet"
      xmlns="http://www.w3.org/2000/svg"
      aria-hidden="true"
      focusable="false">
-  <g class="ap-cycle">
-    <path class="ap-line" d="M490 112 L524 68 M580 68 V102"/>
-    <g class="ap-show" style="--s: 3">
-      <rect class="ap-box" x="370" y="14" width="120" height="54" rx="6" stroke="var(--ap-c1)"/>
-      <circle cx="380" cy="24" r="2.5" fill="var(--ap-c1)"/>
-      <circle cx="389" cy="24" r="2.5" fill="#3d4643"/>
-      <circle cx="398" cy="24" r="2.5" fill="#3d4643"/>
-      <text class="ap-start" x="380" y="52">&gt; Kafka</text>
-      <rect class="ap-cursor" x="470" y="41" width="7" height="13" fill="var(--ap-c1)"/>
-    </g>
-    <g class="ap-show" style="--s: 13">
-      <rect class="ap-box" x="520" y="14" width="120" height="54" rx="6" stroke="var(--ap-c2)"/>
-      <circle cx="530" cy="24" r="2.5" fill="var(--ap-c2)"/>
-      <circle cx="539" cy="24" r="2.5" fill="#3d4643"/>
-      <circle cx="548" cy="24" r="2.5" fill="#3d4643"/>
-      <text class="ap-start" x="530" y="52">&gt; Topic</text>
-      <rect class="ap-cursor" x="620" y="41" width="7" height="13" fill="var(--ap-c2)"/>
-    </g>
-    <g class="ap-show" style="--s: 23">
-      <rect class="ap-box" x="370" y="102" width="120" height="54" rx="6" stroke="var(--ap-c3)"/>
-      <circle cx="380" cy="112" r="2.5" fill="var(--ap-c3)"/>
-      <circle cx="389" cy="112" r="2.5" fill="#3d4643"/>
-      <circle cx="398" cy="112" r="2.5" fill="#3d4643"/>
-      <text class="ap-start" x="380" y="140">&gt; Producer</text>
-      <rect class="ap-cursor" x="470" y="129" width="7" height="13" fill="var(--ap-c3)"/>
-    </g>
-    <g class="ap-show" style="--s: 33">
-      <rect class="ap-box" x="520" y="102" width="120" height="54" rx="6" stroke="var(--ap-c4)"/>
-      <circle cx="530" cy="112" r="2.5" fill="var(--ap-c4)"/>
-      <circle cx="539" cy="112" r="2.5" fill="#3d4643"/>
-      <circle cx="548" cy="112" r="2.5" fill="#3d4643"/>
-      <text class="ap-start" x="530" y="140">&gt; Consumer</text>
-      <rect class="ap-cursor" x="620" y="129" width="7" height="13" fill="var(--ap-c4)"/>
-    </g>
-    <circle class="ap-send" style="--s: 46" r="4.5" fill="var(--ap-c5)"/>
-    <circle class="ap-send" style="--s: 55" r="4.5" fill="var(--ap-c5)"/>
-    <circle class="ap-send" style="--s: 64" r="4.5" fill="var(--ap-c5)"/>
-    <circle class="ap-send" style="--s: 73" r="4.5" fill="var(--ap-c5)"/>
+  <path class="ap-line" d="M490 112 L524 68 M580 68 V102"/>
+  <g>
+    <rect class="ap-box" x="370" y="14" width="120" height="54" rx="6" stroke="var(--ap-c1)"/>
+    <circle cx="380" cy="24" r="2.5" fill="var(--ap-c1)"/>
+    <circle cx="389" cy="24" r="2.5" fill="#3d4643"/>
+    <circle cx="398" cy="24" r="2.5" fill="#3d4643"/>
+    <text class="ap-start" x="380" y="52">&gt; Kafka</text>
+    <rect class="ap-cursor" x="470" y="41" width="7" height="13" fill="var(--ap-c1)"/>
   </g>
+  <g>
+    <rect class="ap-box" x="520" y="14" width="120" height="54" rx="6" stroke="var(--ap-c2)"/>
+    <circle cx="530" cy="24" r="2.5" fill="var(--ap-c2)"/>
+    <circle cx="539" cy="24" r="2.5" fill="#3d4643"/>
+    <circle cx="548" cy="24" r="2.5" fill="#3d4643"/>
+    <text class="ap-start" x="530" y="52">&gt; Topic</text>
+    <rect class="ap-cursor" x="620" y="41" width="7" height="13" fill="var(--ap-c2)"/>
+  </g>
+  <g>
+    <rect class="ap-box" x="370" y="102" width="120" height="54" rx="6" stroke="var(--ap-c3)"/>
+    <circle cx="380" cy="112" r="2.5" fill="var(--ap-c3)"/>
+    <circle cx="389" cy="112" r="2.5" fill="#3d4643"/>
+    <circle cx="398" cy="112" r="2.5" fill="#3d4643"/>
+    <text class="ap-start" x="380" y="140">&gt; Producer</text>
+    <rect class="ap-cursor" x="470" y="129" width="7" height="13" fill="var(--ap-c3)"/>
+  </g>
+  <g>
+    <rect class="ap-box" x="520" y="102" width="120" height="54" rx="6" stroke="var(--ap-c4)"/>
+    <circle cx="530" cy="112" r="2.5" fill="var(--ap-c4)"/>
+    <circle cx="539" cy="112" r="2.5" fill="#3d4643"/>
+    <circle cx="548" cy="112" r="2.5" fill="#3d4643"/>
+    <text class="ap-start" x="530" y="140">&gt; Consumer</text>
+    <rect class="ap-cursor" x="620" y="129" width="7" height="13" fill="var(--ap-c4)"/>
+  </g>
+  <circle class="ap-send" style="--s: 4" r="4.5" fill="var(--ap-c5)"/>
+  <circle class="ap-send" style="--s: 28" r="4.5" fill="var(--ap-c5)"/>
+  <circle class="ap-send" style="--s: 52" r="4.5" fill="var(--ap-c5)"/>
+  <circle class="ap-send" style="--s: 76" r="4.5" fill="var(--ap-c5)"/>
 </svg>
 
 <div class="ap-hero-text">
-  <p class="ap-kicker">Professional Analytics</p>
+  <p class="ap-kicker"><a href="https://github.com/professional-analytics">Professional Analytics</a></p>
   <h1>Kafka.</h1>
   <p class="ap-lede">Stream messages.
   Use a four-terminal workflow
